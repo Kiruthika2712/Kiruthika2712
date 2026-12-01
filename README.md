@@ -8,16 +8,16 @@
 <pre>
 ┌──(kiruthika㉿cyber)-[~]
 └─$ whoami
-👩‍💻 Kiruthika Sivakumar
-🔐 Cybersecurity Engineer
+  Kiruthika Sivakumar
+  Cybersecurity Engineer
 
 
 ┌──(kiruthika㉿cyber)-[~]
 └─$ ls ~/interests
-🛡️ Product-Security/
-🌐 Network-Security/
-🎯 Threat-Modeling/
-🐧 Linux/
+ Product-Security/
+ Network-Security/
+ Threat-Modeling/
+ Linux/
 
 [SUCCESS] A Cybersecurity engineer making this digital world a lil' safer🔐
 [SECURED] Making the internet behave itself😌
